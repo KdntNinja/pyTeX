@@ -1,5 +1,5 @@
-from pytex.tokens import tokenize
+from pytex import TUI
 
 if __name__ == "__main__":
-    latex: str = "M = \\sqrt{5.3^2 + (1.45 * 2)^2}"
-    print(tokenize(latex))
+    expr = r"\frac{x_1 + 2}{\sqrt{y^2 + 1}}"
+    TUI().run()
