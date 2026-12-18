@@ -1,7 +1,7 @@
 from textual.app import App, ComposeResult
 from textual.widgets import Input, Static
 
-class TIU(App)
+class TUI(App):
     CSS= """
     #display-box {
         dock: bottom;
@@ -20,9 +20,6 @@ class TIU(App)
         yield Static("The output will be displayed here.", id="display-box")
 
     def on_input_submitted(self, event: Input.Submitted) -> None:
-        display = self.query_one("display-box", Static)
+        display = self.query_one("#display-box", Static)
         display.update(event.value)
         event.input.value = ""
-
-if __name__ == "__main__":
-    TIU().run()
