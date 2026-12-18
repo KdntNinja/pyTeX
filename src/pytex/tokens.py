@@ -68,7 +68,9 @@ TOKEN_SPEC = [
     ("OP", r"[+\-*/]"),
     ("WS", r"\s+"),
 ]
-TOKEN_RE = re.compile("|".join(f"(?P<{name}>{pattern})" for name, pattern in TOKEN_SPEC))
+TOKEN_RE = re.compile(
+    "|".join(f"(?P<{name}>{pattern})" for name, pattern in TOKEN_SPEC)
+)
 
 
 def tokenize(text: str) -> list[tuple[str, str]]:
