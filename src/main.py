@@ -1,5 +1,5 @@
-from pytex import TUI
+from pytex import run
 
 if __name__ == "__main__":
-    expr = r"\frac{x_1 + 2}{\sqrt{y^2 + 1}}"
-    TUI().run()
+    # \frac{x_1 + 2}{\sqrt{y^2 + 1}}
+    run()
