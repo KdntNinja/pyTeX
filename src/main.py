@@ -1,4 +1,5 @@
-from pytex import TUI
+from pytex.tokens import tokenize
 
 if __name__ == "__main__":
-    TUI().run()
+    latex: str = "M = \\sqrt{5.3^2 + (1.45 * 2)^2}"
+    print(tokenize(latex))
