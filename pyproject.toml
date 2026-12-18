@@ -1,0 +1,19 @@
+[project]
+name = "pytex"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "KdntNinja", email = "KdntNinja@proton.me" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "textual>=8.2.8",
+]
+
+[project.scripts]
+pytex = "pytex:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
